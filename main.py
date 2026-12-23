@@ -2,15 +2,16 @@
 """The Funniest One-Line Excuse Your Alarm Clock Gave for Not
 Waking You — entry program.
 
-Version 3, dream-villain cluster: a 6:59 smile in your sleep —
-one load-bearing minute before the alarm — and the clock refuses
-to be the villain in a dream finally going well.
+Version 4, champion, five-star-review cluster: set for 7, thanked
+at 7:01 in your sleep — the clock reads it as a five-star review
+of doing absolutely nothing; two load-bearing times, label beat
+at the end.
 """
 
 LINE = (
-    "I didn't wake you because at 6:59 you smiled in your sleep, "
-    "and I refuse to be the villain in a dream that was finally "
-    "going well."
+    "In my defense, you set me for 7, thanked me at 7:01 in your "
+    "sleep, and I took that as a five-star review of doing "
+    "absolutely nothing."
 )
 
 
