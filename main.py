@@ -2,15 +2,15 @@
 """The Funniest One-Line Excuse Your Alarm Clock Gave for Not
 Waking You — entry program.
 
-Version 1, phone-stole-my-job cluster: three years of the phone
-taking credit, so the clock lets it work the 7 AM shift alone —
-workplace grievance instead of the snooze cliché.
+Version 2, filed-as-optional cluster: the clock reclassifies the
+7 AM wake-up as optional paperwork and goes back to counting
+snores — bureaucracy as the mechanism.
 """
 
 LINE = (
-    "I didn't ring because your phone has been taking credit for "
-    "my job for three years, so I let it handle the 7 AM shift "
-    "alone."
+    "I stayed silent because you looked so peaceful that I filed "
+    "your 7 AM wake-up under 'optional' and went back to counting "
+    "your snores."
 )
 
 
