@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""I didn't ring at 7 because yesterday you called me 'useless' at 7:01, so today I took the performance review seriously.
+"""I stayed silent at 7 because your boss called at 6:58 asking if you were 'really sick,' and I refuse to be Exhibit A.
 
 The Funniest One-Line Excuse Your Alarm Clock Gave for Not
 Waking You — entry program.
 
-Version 6, champion, performance-review cluster: the clock
-treats yesterday's insult as a formal review and complies with
-it today — the mechanism is malicious obedience, the two times
-(7:00 silence answering a 7:01 insult) carry the arithmetic,
-and the second person is on stage delivering the review that
-caused it. One sentence, within the 160-character cap.
+Version 7, champion, courtroom-evidence cluster: the clock
+stays silent at 7 because the boss, the second person on stage,
+called at 6:58 testing the sick story — the two times make the
+clock the one witness who could blow the alibi, and the tag
+refuses the role of Exhibit A. One sentence, within the
+160-character cap.
 """
 
 LINE = (
-    "I didn't ring at 7 because yesterday you called me "
-    "'useless' at 7:01, so today I took the performance review "
-    "seriously."
+    "I stayed silent at 7 because your boss called at 6:58 "
+    "asking if you were 'really sick,' and I refuse to be "
+    "Exhibit A."
 )
 
 
