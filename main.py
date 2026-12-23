@@ -2,16 +2,15 @@
 """The Funniest One-Line Excuse Your Alarm Clock Gave for Not
 Waking You — entry program.
 
-Version 4, champion, five-star-review cluster: set for 7, thanked
-at 7:01 in your sleep — the clock reads it as a five-star review
-of doing absolutely nothing; two load-bearing times, label beat
-at the end.
+Version 5, champion, mercy cluster: rang at 7:00, begged off
+with a whispered please at 7:01 — the clock pleads mercy, not
+malfunction; two load-bearing times, label beat at the end.
 """
 
+# Title = full text of the line below.
 LINE = (
-    "In my defense, you set me for 7, thanked me at 7:01 in your "
-    "sleep, and I took that as a five-star review of doing "
-    "absolutely nothing."
+    "I rang at 7:00, you whispered 'please, not today' at 7:01 "
+    "— in my defense, that wasn't a malfunction, it was mercy."
 )
 
 
