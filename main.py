@@ -2,15 +2,15 @@
 """The Funniest One-Line Excuse Your Alarm Clock Gave for Not
 Waking You — entry program.
 
-Version 2, filed-as-optional cluster: the clock reclassifies the
-7 AM wake-up as optional paperwork and goes back to counting
-snores — bureaucracy as the mechanism.
+Version 3, dream-villain cluster: a 6:59 smile in your sleep —
+one load-bearing minute before the alarm — and the clock refuses
+to be the villain in a dream finally going well.
 """
 
 LINE = (
-    "I stayed silent because you looked so peaceful that I filed "
-    "your 7 AM wake-up under 'optional' and went back to counting "
-    "your snores."
+    "I didn't wake you because at 6:59 you smiled in your sleep, "
+    "and I refuse to be the villain in a dream that was finally "
+    "going well."
 )
 
 
